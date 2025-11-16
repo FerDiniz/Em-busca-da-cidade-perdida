@@ -1,0 +1,24 @@
+body {
+    background-color:#2a349b;
+    color:aliceblue;
+    font-family: "Libertinus Sans", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    margin: 0;
+}
+
+button {
+    background-color:#9da6d8;
+    color:aliceblue;
+    font-family: "Libertinus Sans", sans-serif;
+}
+
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display:block;
+}
